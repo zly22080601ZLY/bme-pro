@@ -75,11 +75,11 @@
 
 | 周 | 任务 | 交付物 | 验收标准 | 状态 |
 |---|---|---|---|---|
-| W1 | **D1** 十页文献 §2 光疗证据强度（含 Cochrane 与元分析为何不矛盾） | 一节 markdown | 效应量带样本量与参数 | ⬜ |
-| W1 | **D2** §3 为什么剂量不可比（机制压缩到 3 段 + melanopic EDI） | 一节 markdown | 不与报告 1.2 节重复 | ⬜ |
-| W2 | **D3** §4 为什么瓶颈是时点（PRC 共识 + 参数缺口） | 一节 markdown | 引用 ≥5 篇 | ⬜ |
-| W2 | **D4** §5 相位估计（行为锚上限、偏倚不可测、温度通道） | 一节 markdown | 与 `docs/30-validation/` 口径一致 | ⬜ |
-| W2 | **D5** 建 `refs.bib`（`matrix.md` 里 16 条） | `docs/10-literature/refs.bib` | key 与 matrix 一致 | ⬜ |
+| W1 | **D1** 十页文献 §2 光疗证据强度（含 Cochrane 与元分析为何不矛盾） | 一节 markdown（`10-literature/deliverable/w1-s2-evidence-strength-2026-12-05-v1.md`） | 效应量带样本量与参数 | ✅ |
+| W1 | **D2** §3 为什么剂量不可比（机制压缩到 3 段 + melanopic EDI） | 一节 markdown（`10-literature/deliverable/w1-s3-pathway-dosimetry-2026-12-05-v1.md`） | 不与报告 1.2 节重复 | ✅ |
+| W2 | **D3** §4 为什么瓶颈是时点（PRC 共识 + 参数缺口） | 一节 markdown + docx（`10-literature/deliverable/w2-s4-timepoint-bottleneck-2026-12-13-v1.*`） | 引用 ≥5 篇（实引 10 个 key，逐条带页码） | ✅ |
+| W2 | **D4** §5 相位估计（行为锚上限、偏倚不可测、温度通道） | 一节 markdown + docx（`10-literature/deliverable/w2-s5-phase-estimation-2026-12-13-v1.*`） | 与 `docs/30-validation/` 口径一致；5.3 情景值自洽（σ=0.8 → 7 夜 1.05 h） | ✅ |
+| W2 | **D5** 建 `refs.bib`（`matrix.md` 里 16 条 → W2 扩至 27 条） | `docs/10-literature/refs.bib`（W1 16 + W2 新增 11），`matrix.md` 同步 27 行 | key 与 matrix 一致（脚本校验 27=27，无大小写差异） | ✅ |
 | W3 | **D6** 文献定稿；终稿整合排版 | 终稿 v1 | 页数 ≤10 | ⬜ |
 | W3 | **D7** 图表统一（字号、单位、中英文） | `figures/` | 全套风格一致 | ⬜ |
 | W4 | **D8** 答辩 PPT；讲稿（光疗为何有效、节律与 AD） | PPT + 讲稿 | 每页一句话主张 | ⬜ |
