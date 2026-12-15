@@ -67,7 +67,8 @@ deliverable/lit-review-2026-12-20-v1.md
 文献给出的参数若进了代码，必须写进 `src/adlight/config.py` 的 provenance：
 
 ```python
-advance_peak: float = 3.7   # LIT Khalsa 2003（原 5.0 相对睡眠中点，换算而来）
+advance_peak: float = 3.7   # SET：由原稿相对睡眠中点 5.0 平移 −1.3 h 得到；
+                            # Khalsa 2003 原文峰位为 4.05 / 19.38，仅作形态参考，非 LIT
 ```
 
 反过来，代码里任何"设定值"在交稿里都要能指认它是设定值，不能写成文献结论。
